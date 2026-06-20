@@ -15,4 +15,4 @@ A Python pygame game inspired by Space Invaders.
 Space : Fire bullets
 q : quit 
 
-# the different number assigned to alien_inasion are trials . For final project please refer to alien_invasion8.py . 
+## the different number assigned to alien_invasion are trials . For final project please refer to alien_invasion8.py . 
